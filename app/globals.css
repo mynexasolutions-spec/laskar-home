@@ -138,9 +138,7 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;letter-spacing:-.02em;font-w
 .card:hover .badge{background:var(--green);color:#fff;rotate:360deg}
 .card h3{font-size:19px;line-height:1.3;padding:14px 22px 6px}
 .card p{padding:0 22px;color:var(--grey);font-size:14.5px;flex:1}
-.card footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-end;padding:18px 22px 22px}
-.card small{display:block;color:var(--green);font-weight:700;font-size:12px}
-.card b{font-size:23px;color:var(--dark)}
+.card footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start;padding:18px 22px 22px}
 
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -154,14 +152,13 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;letter-spacing:-.02em;font-w
 .plan:hover{transform:translateY(-8px);box-shadow:0 30px 50px -28px rgba(15,81,50,.5)}
 .plan>i{color:var(--green);display:inline-block}
 .plan>i .ic{width:34px;height:34px}
-.plan h3{font-size:18px}
-.price{font-size:42px;font-weight:800;color:var(--dark);margin:6px 0 16px;font-variant-numeric:tabular-nums}
+.plan h3{font-size:18px;margin-bottom:16px}
 .plan ul{text-align:left;font-size:14px;margin-bottom:24px}
 .plan li{padding:5px 0 5px 26px;position:relative}
 .plan li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
 .plan .btn{width:100%}
 .popular{background:linear-gradient(160deg,var(--dark),var(--green));color:#fff;padding-block:48px;border:0}
-.popular>i,.popular .price,.popular li::before{color:var(--gold)}
+.popular>i,.popular li::before{color:var(--gold)}
 .tag{position:absolute;top:-14px;left:50%;translate:-50%;background:var(--gold);color:var(--ink);font-size:12px;font-weight:800;padding:6px 18px;border-radius:30px;white-space:nowrap;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(247,198,47,.7)}70%,100%{box-shadow:0 0 0 12px rgba(247,198,47,0)}}
 

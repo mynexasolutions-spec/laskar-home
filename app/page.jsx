@@ -6,7 +6,7 @@ import CtaBanner from "@/components/CtaBanner";
 import Follow from "@/components/Follow";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
-import Pricing from "@/components/Pricing";
+import Packages from "@/components/Packages";
 import Reviews from "@/components/Reviews";
 import Services from "@/components/Services";
 import Steps from "@/components/Steps";
@@ -27,7 +27,7 @@ export default function Home() {
         <Services />
         <WhyUs />
         <Steps />
-        <Pricing />
+        <Packages />
         <Areas />
         <Reviews />
         <Faq />

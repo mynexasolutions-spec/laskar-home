@@ -45,7 +45,7 @@ export default function Header() {
               ))}
             </div>
           </div>
-          <Link href="/pricing" onClick={close}>Pricing</Link>
+          <Link href="/packages" onClick={close}>Packages</Link>
           <Link href="/contact" onClick={close}>Contact</Link>
           <div className="menu-cta">{buttons}</div>
         </nav>

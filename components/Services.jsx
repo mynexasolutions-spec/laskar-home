@@ -19,7 +19,6 @@ export default function Services() {
               <h3>{s.title}</h3>
               <p>{s.text}</p>
               <footer>
-                <div><small>Starting at</small><b>₹{s.price}</b></div>
                 <a className="btn btn-fill btn-sm" href={waLink(s.title)} target="_blank" rel="noopener">Contact Now</a>
               </footer>
             </article>

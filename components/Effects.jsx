@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
-// Scroll progress, hero parallax, scroll reveal, price count-up and card tilt
+// Scroll progress, hero parallax, scroll reveal, card tilt
 export default function Effects() {
   const pathname = usePathname();
 
@@ -25,23 +25,10 @@ export default function Effects() {
     listen(window, "scroll", onScroll, { passive: true });
     onScroll();
 
-    const countUp = (el) => {
-      const end = Number(el.dataset.count);
-      const start = performance.now();
-      const step = (now) => {
-        const p = Math.min(Math.max((now - start) / 1400, 0), 1);
-        el.textContent = Math.round(end * (1 - (1 - p) ** 3)).toLocaleString("en-IN");
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-
     const io = new IntersectionObserver((entries) => {
       entries.forEach(({ target, isIntersecting }) => {
         if (!isIntersecting) return;
         target.dataset.show = "";
-        const price = target.querySelector("[data-count]");
-        if (price && !calm) countUp(price);
         io.unobserve(target);
       });
     }, { threshold: 0.12 });

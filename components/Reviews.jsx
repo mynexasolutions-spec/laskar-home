@@ -51,7 +51,7 @@ export default function Reviews() {
               <figure key={i}>
                 <div className="stars">★★★★★</div>
                 <blockquote>“{r.text}”</blockquote>
-                <figcaption><b>{r.name[0]}</b><span>{r.name}<small>{r.area} · Sample review</small></span></figcaption>
+                <figcaption><b>{r.name[0]}</b><span>{r.name}<small>{r.area} · Example feedback</small></span></figcaption>
               </figure>
             ))}
           </div>

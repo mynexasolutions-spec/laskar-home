@@ -1,6 +1,5 @@
 import { pageMeta } from "@/lib/seo";
 import BookingForm from "@/components/BookingForm";
-import Follow from "@/components/Follow";
 import Icon from "@/components/Icon";
 import PageHero from "@/components/PageHero";
 import { AREAS, EMAIL, PHONE_DISPLAY, mailLink, telLink, waLink } from "@/lib/site";
@@ -44,7 +43,6 @@ export default function Contact() {
       </div>
 
       <BookingForm />
-      <Follow />
     </main>
   );
 }
