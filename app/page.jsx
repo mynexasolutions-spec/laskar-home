@@ -6,6 +6,7 @@ import CtaBanner from "@/components/CtaBanner";
 import Follow from "@/components/Follow";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
+import MachineCleaning from "@/components/MachineCleaning";
 import Packages from "@/components/Packages";
 import Reviews from "@/components/Reviews";
 import Services from "@/components/Services";
@@ -24,6 +25,7 @@ export default function Home() {
       <main id="top">
         <JsonLd data={businessSchema} />
         <Hero />
+        <MachineCleaning tint />
         <Services />
         <WhyUs />
         <Steps />

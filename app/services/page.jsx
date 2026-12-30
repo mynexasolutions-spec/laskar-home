@@ -1,6 +1,7 @@
 import { pageMeta } from "@/lib/seo";
 import CtaBanner from "@/components/CtaBanner";
 import Included from "@/components/Included";
+import MachineCleaning from "@/components/MachineCleaning";
 import PageHero from "@/components/PageHero";
 import Services from "@/components/Services";
 import Steps from "@/components/Steps";
@@ -16,6 +17,7 @@ export default function ServicesPage() {
     <main id="top">
       <PageHero eyebrow="Services" title="Deep Cleaning for Every Corner" text="Choose a service and see what we clean in each area." />
       <Services />
+      <MachineCleaning tint />
       <Included />
       <Steps />
       <CtaBanner />
